@@ -2,6 +2,7 @@
 * User ID: The ID for patients or caretakers to access to get in the application.
 * Sign in: The button in application where the users can access the application by user ID.
 * Date started: Date and time(hour/minute/second), used to specify the time for recording of patients, and it can be edited.
+* view problems: This button is used to show the selected patients' problems.
 * Problem title: To describe where the patient have problem.
 * Record title: To describe what specific problems the patients have.
 * Care provider comment: The care provider can take the record about the problems of the patients’ different body, and they can recommend what the patient  should to notice.
