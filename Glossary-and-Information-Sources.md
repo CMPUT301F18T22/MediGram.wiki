@@ -14,46 +14,5 @@
 * List of patients: Show how many patients are here, and it also shows the start date and how many records in this patient .If people click the button of the patient name, it will show a new interface which will show the specific information of patients’ problems. 
 * List of problems: Show how many patients are here and some basic information of this problem. If people click the button of the patient name, it will show a new interface which will show the specific information of patients’ problems.
 * Daily reminder: Patients can set a reminder, which can remind them to take the picture for their problems.
-slideshow: It used to show all the pictures, which are sent in this aplication. 
+slideshow: It used to show all the pictures, which are sent in this application. 
 
-
-
-The similar application resource: 
-http://www.cs.bham.ac.uk/~rjh/courses/IntroductionToHCI/2016-17/Submissions/Group17.pdf
-
-
-
-
-
-
-MIT License
-
-
-
-Copyright (c) 2017 MediGram
-
-
-
-
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
