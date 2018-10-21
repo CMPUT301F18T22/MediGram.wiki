@@ -7,8 +7,9 @@
 * Care provider comment: The care provider can take the record about the problems of the patients’ different body, and they can recommend what the patient  should to notice.
 * Patient comment: For different specific problems, the patient can edit what symptom they have by themselves.
 * Gallery: An interface show the pictures which are sent by patients and care providers in this record.
-* Mapping of records : when patient click the map button, the application will take a record where the patients.
 * Geolocation: The location of the user designated by a coordinate system on planet Earth. This information is usually found by a GPS. 
+* Map: when people click the map button, there will show an interface, which will give all the records of Geolocation.
+* Add Geolocation: when patient click the this button, the application will take a record where the patients is now, and it will be taken into mapping of records immediately.
 * List of patients: Show how many patients are here, and it also shows the start date and how many records in this patient .If people click the button of the patient name, it will show a new interface which will show the specific information of patients’ problems. 
 * List of problems: Show how many patients are here and some basic information of this problem. If people click the button of the patient name, it will show a new interface which will show the specific information of patients’ problems.
 * Daily reminder: Patients can set a reminder, which can remind them to take the picture for their problems.
