@@ -1,6 +1,3 @@
-https://docs.google.com/document/d/118fhU9D-jTxoJiKWhy3qm9A0kNTBbVKNotzuDqmjqG0/edit?usp=sharing
-
-
 * User: A person who runs the application, and there are usually two characters who are care providers(caretakers) or patients.
 * User ID: The ID for patients or caretakers to access to get in the application.
 * Sign in: The button in application where the users can access the application by user ID.
