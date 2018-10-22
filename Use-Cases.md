@@ -115,6 +115,7 @@ Basic flow:
    3. enter a body area keyword and click “search” button to search specific problems
 
 Exception:
+
 2: user input invalid (no such keyword)
 
 2.1: enter again
@@ -172,6 +173,7 @@ Postconditions:
 * a new problem is added to list of problems
 
 Basic flow:
+
 1. enter a problem title
 2. set date & time with pop-up calendar and clock
 3. write description of the problem
@@ -180,6 +182,7 @@ Basic flow:
 6. add at least two pictures 
 
 Exception:
+
 1: problem title too long (limit 30 chars)
 
 1.1: go back to flow 1, choose another title
@@ -349,6 +352,7 @@ Basic flow:
 10.  new record added
 
 Exception:
+
 2: title too long
 
 2.1: re-enter tile
@@ -396,6 +400,7 @@ Basic flow:
 5. record updated
 
 Exception:
+
 2: title too long
 
 2.1: do 2 in Basic flow again
@@ -465,13 +470,15 @@ Basic flow:
    2. add geo-locations
    3. see gallery of pictures (up to 10 pictures, each under 65536 kb in size)
    4. read care provider’ comment(s)
+
 Exception:
+
 1b: picture too big in size or more than 10 pictures in total
 
 1b.1: refuse to add picture
 
 --------------------------------------------------------------------------------------------------------------------
-### **UC-C-01**  (6.01.01)
+### **UC-C-01**  (US 06.01.01)
 Use case name: view patient
 
 Actors:
@@ -491,14 +498,17 @@ Postconditions:
 * If some key words are typed in the searching bar, take the care provider to UC-C-02 
 
 Basic flow:
+
 1. The care provider logged in 
+
 2. The system will show the searching bar at the top of the screen and provide the list of patient names with the edit button and a add patient button on the button to the user
 
 Exception:
+
 1. if there is no patient assign to this care provider display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-C-02**  7.01.01
+### **UC-C-02**  (US 07.01.01)
 Use case name: add patient 
 
 Actors:
@@ -520,10 +530,15 @@ Postconditions:
 Basic flow:
 
 1.The care provider click on the add button in view patient (UC-C-01)
-2. The system generate a new activity that allow the care provider to input Patient User ID
-3. The care provider input these informations
+
+2.The system generate a new activity that allow the care provider to input Patient User ID
+
+3.The care provider input these informations
+
 4.The system generate a new tag for the new patient in the view patient screen (UC-C-01)
+
 Exception:
+
 1. The minimum user id should be at least 8 characters
 
 2. The description should be no more than 300 words otherwise the information will not be solved
@@ -550,19 +565,30 @@ Postconditions:
 
 
 Basic flow:
+
 1.The care provider type the target patient’s user id in the searching bar
+
 2.The system finds the target patient and display him on the top of the list
+
 3.The care provider click the target patient 
+
 4.The system will show the contact information including the email and phone number of the patient
+
 5.the care provider click view problem
+
 6.a list of the problem that the patient has
+
 7.For specific problems the care provider will type the key words for the problem 
+
 8.The system will find the specific problem
+
 9.The care provider click into the problem
+
 10.The system display information includes gps location, picture of the past 
 
 
 Exception:
+
 1.There could be no such patient so display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
@@ -587,13 +613,19 @@ Postconditions:
 
 
 Basic flow:
+
 1.The care provider noticed that there a new record to be commented after he find the specific problems
+
 2.The care provider click the problem he needs to be commented
+
 3.The system will show all the record of the problem in a list and pop up a window which ask the care provider to type in comment
+
 4.The care provider type his comment and submit the comment
+
 5.The system update the comment to the list of the problem
 
 Exception:
+
 1.There could be no such patient so display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
@@ -616,10 +648,13 @@ Postconditions:
 * problems matching with keywords shown in the list
 
 Basic flow:
+
 1. The care provider type in the searching box with keywords (can include geo-location and body parts for problem and records keywords)
+
 2.The system  pops up the problem or the records which matches the keywords
 
 Exception:
+
 1. if the keywords doesn’t exist then display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
