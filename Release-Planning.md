@@ -117,7 +117,7 @@ See details of one record
 
 
 ## Care provider(November 20th)
-##  View patient
+##  View patient(November 20th)
 The care provider can view the list of patients that he assigned to, also he is able to find the add button and searching bar on the screen
 
 > Related user story:
