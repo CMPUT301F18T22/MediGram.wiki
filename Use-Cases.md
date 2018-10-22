@@ -553,11 +553,14 @@ Basic flow:
 1.The care provider type the target patient’s user id in the searching bar
 2.The system finds the target patient and display him on the top of the list
 3.The care provider click the target patient 
-4.The system will show a list of the problem that the patient has
-5.For specific problems the care provider will type the key words for the problem 
-6.The system will find the specific problem
-7.The care provider click into the problem
-8.The system display information includes gps location, picture of the past records
+4.The system will show the contact information including the email and phone number of the patient
+5.the care provider click view problem
+6.a list of the problem that the patient has
+7.For specific problems the care provider will type the key words for the problem 
+8.The system will find the specific problem
+9.The care provider click into the problem
+10.The system display information includes gps location, picture of the past 
+
 
 Exception:
 1.There could be no such patient so display “none”
