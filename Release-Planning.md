@@ -79,7 +79,7 @@ Delete a problem from the list of problems
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 <br>
 
-## Patient add record (November 17th)
+## Add record (November 17th)
 Add a detailed record to a problem
 
 > Related user story:
@@ -117,7 +117,7 @@ See details of one record
 
 
 ## Care provider(November 20th)
-##  view patient
+##  View patient
 The care provider can view the list of patients that he assigned to, also he is able to find the add button and searching bar on the screen
 
 > Related user story:
@@ -170,7 +170,7 @@ Make change(s) to an existing record
 <br>As a patient, I want to specify a geo location on a map of a record.
 
 
-## Search problem(November 31st)
+## Patient search problem(November 31st)
 search problems and records according to  specific key word
 
 > Related user story:
@@ -182,7 +182,7 @@ search problems and records according to  specific key word
 <br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 <br>
 
-## Search record(December 1st)
+## Patient search record(December 1st)
 search a record from list of record
 
 > Related user story:
