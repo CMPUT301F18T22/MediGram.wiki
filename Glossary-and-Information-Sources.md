@@ -8,14 +8,19 @@
 * **Gallery:** An interface show the pictures which are sent by patients and care providers in this record.
 * **Geo-Location:** The location of the user designated by a coordinate system on planet Earth. This information is usually found by GPS. 
 * **Mapping:**  Showcasing all the records of problem with a Geo-Location on a map, for easier viewing.
-* **Date started:** Date and time(hour/minute/second), used to specify the time for recording of patients, and it can be edited.
-* **Daily reminder:** Patients can set a reminder, which can remind them to take the picture for their problems.
-slideshow: It used to show all the pictures, which are sent in this application. 
+* **Date started:** Date and time(hour/minute/second), used to specify the time at which a problem started.
+* **Daily reminder:** Patients can set a reminder, so that they are reminded to take a daily record.
 
 ## Similar Applications
-VisualDX:
-Pill Reminder and Medication Tracker by Medisafe:
+VisualDX:  
+https://itunes.apple.com/app/visualdx/id348177521?mt=8  
+
+Pill Reminder and Medication Tracker by Medisafe:  
 https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_CA
+
+**Our Main Advantages:**  
+* VisualDX is only available on iOS. Our target market is the Android user base.
+* Our app helps users with view able skin/body symptoms. Pill Reminder and Medication Tracker by Medisafe only helps users how are under medication.
 
 ## LICENSE
 MIT License
