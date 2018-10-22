@@ -9,7 +9,6 @@
 * **Geo-Location:** The location of the user designated by a coordinate system on planet Earth. This information is usually found by GPS. 
 * **Mapping:**  Showcasing all the records of problem with a Geo-Location on a map, for easier viewing.
 * **Date started:** Date and time(hour/minute/second), used to specify the time at which a problem started.
-* **Daily reminder:** Patients can set a reminder, so that they are reminded to take a daily record.
 
 ## Similar Applications
 VisualDX:  
