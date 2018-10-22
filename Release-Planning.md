@@ -116,7 +116,7 @@ See details of one record
 
 
 
-# Care provider(November 20th)
+## Care provider(November 20th)
 ##  view patient
 The care provider can view the list of patients that he assigned to, also he is able to find the add button and searching bar on the screen
 
@@ -170,7 +170,7 @@ Make change(s) to an existing record
 <br>As a patient, I want to specify a geo location on a map of a record.
 
 
-## Search problem(November 1st)
+## Search problem(November 31st)
 search problems and records according to  specific key word
 
 > Related user story:
