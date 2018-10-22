@@ -1,35 +1,27 @@
-## Special Terminology 
-* **User:** A person who runs the application. there are two types of users, Care providers(sometimes referred to as Doctors) and Patients.
-* **Patient:** The user who suffers from the problem. A patient can add/edit what symptom they have as problems.
-* **Care provider:** A care provider maybe a Doctor who monitors the patient's problems. They can add comments to a patient's problems.  
-* **User ID:** The ID for patients or caretakers to access to get in the application.
-* **Sign in:** The process in application where the users can access their related data by user ID.
-* **Problem:** An symptom that the patient has and wants to keep track of any changes to said symptom.
-* **Record:** A comment or photo of an given problem that the Patient/Care Provider can add to showcase as evidence of the problem changing.
-* **Gallery:** An interface that shows the pictures which were uploaded by patients in a given record.
-* **Mapping:** Both patients and care providers can map all the records with Geo-Location on map for easier viewing.
+## Special Terminology
+* **User:** A person who runs the application. There are two types, care providers(sometimes referred to as Doctors) and Patients.
+* **Care provider:** A user who monitors an assigned patient's problems. The care provider can add comments to a Patient's records.
+* **Patient:** A user who has suffers of a problem, which they want to keep track of. The patient can add/edit problems and records.
+* **User ID:** An ID used to gain access to the application and view related data. Both patients and Care provides can create one if they do not already have one.
+* **Problem:** A symptom that a patient wants to keep records of as to track the changes of said symptom.
+* **Record:** A photo or note of of the symptom, to be used as evidence of change in a problem.
+* **Gallery:** An interface show the pictures which are sent by patients and care providers in this record.
 * **Geo-Location:** The location of the user designated by a coordinate system on planet Earth. This information is usually found by GPS. 
-* **Body-Location:** A photo of a body part that is used as a reference, such that any photo record that is added is consistent with the overall problem body location.
-* **Assigned Patients:** A given Care provider's assigned patients. The Care provider can monitor a patient's problem by viewing any record, and/or adding a comment.   
-* **Online/Offline Behaviour:** Patients have their data synchronised with the network when they are online. And when they are offline, they can add/edit problems or records, and those updates will be synced when they next have internet. 
-* **Date started:** Date and time(hour/minute/second), used to specify the time for recording of patients, and it can be edited later.
-* **Daily reminder:** Patients can set a reminder, which can remind them to take the picture for their problems on a daily basis.
+* **Mapping:**  Showcasing all the records of problem with a Geo-Location on a map, for easier viewing.
+* **Date started:** Date and time(hour/minute/second), used to specify the time for recording of patients, and it can be edited.
+* **Daily reminder:** Patients can set a reminder, which can remind them to take the picture for their problems.
+slideshow: It used to show all the pictures, which are sent in this application. 
 
 ## Similar Applications
-VisualDX:  
-https://itunes.apple.com/app/visualdx/id348177521?mt=8
-
-Pill Reminder and Medication Tracker by Medisafe:  
+VisualDX:
+Pill Reminder and Medication Tracker by Medisafe:
 https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_CA
-
-**Our Advantages**  
-* VisualDX is only available on the iOS. We are targeting the Android market.
-* Our App focuses on Skin/Body problems, Pill Reminder and Medication Tracker by Medisafe only targets medication related issues.
 
 ## LICENSE
 MIT License
 
-Copyright (c) 2018 MediGram
+
+Copyright (c) 201 MediGram
 
 
 
