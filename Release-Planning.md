@@ -168,9 +168,9 @@ Make change(s) to an existing record
 <br>As a sys admin, I want each photograph to be under 65536 bytes in size.
 <br>US 10.01.01
 <br>As a patient, I want to specify a geo location on a map of a record.
+<br>
 
-
-## Patient search problem(November 31st)
+## Patient search problem(November 30th)
 search problems and records according to  specific key word
 
 > Related user story:
