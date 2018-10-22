@@ -1,15 +1,17 @@
-Use Cases
+## Use Cases
 
-Project name: MediGram
-Team 22
+## Project name: MediGram
+
+## Team 22
 
 
-Use case ID naming convention: 
+Use case ID naming conventions: 
+
 UC -- Use Case, S -- Sign up, P -- Patient, C -- Care provider, PC -- P and C, SA -- System Admin
 
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-01**  
+### **UC-01**  
 Use case name: Sign in  
 Actors:  
 * patient
@@ -33,16 +35,21 @@ Postconditions:
 Basic flow:  
 1. starts APP
 2. enter user ID
-2.1. if user has no id, they can choose to sign up
-2.2 click “create an account” button
-1. click “Sign in” button
+
+  2.1. if user has no id, they can choose to sign up
+
+  2.2 click “create an account” button
+
+3. click “Sign in” button
 
 Exception:   
+
 3: user ID not found
-3.1: take user to sign up page (2.1)
+
+3.1: take user to sign up page
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-S-01** (US 03.01.01, US 03.01.02, US 03.01.03)  
+### **UC-S-01** (US 03.01.01, US 03.01.02, US 03.01.03)  
 Use case name: sign up new account
 
 Actors:  
@@ -62,6 +69,7 @@ Postconditions:
 * take user to UC-01
 
 Basic flow:  
+
 1. enter new user ID
 2. enter email
 3. enter phone number
@@ -69,12 +77,15 @@ Basic flow:
 5. click “Create an account” button
 
 Exception:  
+
 1: user ID not valid (too short or already taken)
-1.1: shows warning message to user
-1.2: go back to Basic flow 1
+
+ 1.1: shows warning message to user
+
+ 1.2: go back to Basic flow 1
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-P-01**(US 03.02.01)    
+### **UC-P-01**(US 03.02.01)    
 Use case name: view profile
 
 Actors:
@@ -105,10 +116,11 @@ Basic flow:
 
 Exception:
 2: user input invalid (no such keyword)
+
 2.1: enter again
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-P-02** (US 01.02.01, US 02.09.01)  
+### **UC-P-02** (US 01.02.01, US 02.09.01)  
 Use case name: view problem list
 Actors:
 * patient
@@ -142,7 +154,7 @@ Basic flow:
 Exception:
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-P-03** (US 01.01.01, US 01.01.02, US 01.01.03, US 09.03.01, US 11.03.01)  
+### **UC-P-03** (US 01.01.01, US 01.01.02, US 01.01.03, US 09.03.01, US 11.03.01)  
 Use case name: add problem
 
 Actors:
@@ -169,14 +181,19 @@ Basic flow:
 
 Exception:
 1: problem title too long (limit 30 chars)
+
 1.1: go back to flow 1, choose another title
+
 3: description too long (limit 300 chars)
+
 3.1: go back to flow 3, write description again
+
 6: less than 2 pictures or picture size too big
+
 6.1: ask user to re-add
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-P-04** (US 01.01.02, US 01.01.03, US 01.03.01, US 09.03.01, US 11.03.01)  
+### **UC-P-04** (US 01.01.02, US 01.01.03, US 01.03.01, US 09.03.01, US 11.03.01)  
 Use case name: edit problem
 
 Actors:
@@ -204,14 +221,19 @@ Basic flow:
 
 Exception:
 1: problem title too long
+
 1.1: go back to flow 1, choose another title
+
 3: description too long
+
 3.1: go back to flow 3, write description again
+
 4: less than 2 pictures or picture size too big
+
 4.1: ask user to re-add
 
 --------------------------------------------------------------------------------------------------------------------
-**UC-P-05** (US 04.01.01-02)  
+### **UC-P-05** (US 04.01.01, US 04.02.01, US 04.03.01)  
 Use case name: search problem
 
 Actors:
@@ -230,14 +252,14 @@ Postconditions:
 
 Basic flow:
 1. user taps on search box
-2. enter keywords (can include geo-location keywords)
+2. enter keywords (can include geo-location/body-location keywords)
 3. press “enter” key on virtual keyboard
 4. search results show up (nothing shows up if no matching problems)
 
 Exception:
 
 --------------------------------------------------------------------------------------------------------------------
-**UC-P-06** (US 02.01.01, US 10.03.01, US 11.01.01)  
+### **UC-P-06** (US 02.01.01, US 10.03.01, US 11.01.01)  
 Use case name: view record list
 
 Actors:
@@ -271,7 +293,7 @@ Basic flow:
 Exception:
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-P-07** (US 01.04.01)  
+### **UC-P-07** (US 01.04.01)  
 Use case name: delete problem
 
 Actors:
@@ -296,7 +318,7 @@ Basic flow:
 Exception:
 
 --------------------------------------------------------------------------------------------------------------------
-**UC-P-08** (US 01.01.02, US 01.01.03, US 01.05.01, US 02.02-06.01, US 02.08.01, US 09.01.02, US 09.03.01, US 10.01.01, US 11.02.01)  
+### **UC-P-08** (US 01.01.02, US 01.01.03, US 01.05.01, US 02.02-06.01, US 02.08.01, US 09.01.02, US 09.03.01, US 10.01.01, US 11.02.01)  
 Use case name: add record 
 
 Actors:
@@ -328,16 +350,23 @@ Basic flow:
 
 Exception:
 2: title too long
+
 2.1: re-enter tile
+
 3: user input body location not found
+
 3.1: re-enter a body location
+
 5: total number of photo more than 10 or photo size exceeds 65536 kb
+
 5.1: refuse to save photo
+
 7: description too long
+
 7.1: do 7 again
 
 --------------------------------------------------------------------------------------------------------------------
-**UC-P-09** (US 10.01.01, US 01.01.02, US 01.01.03, US 09.01.02, US 09.03.01)  
+### **UC-P-09** (US 10.01.01, US 01.01.02, US 01.01.03, US 09.01.02, US 09.03.01)  
 Use case name: edit record
 
 Actors:
@@ -368,14 +397,19 @@ Basic flow:
 
 Exception:
 2: title too long
+
 2.1: do 2 in Basic flow again
+
 3: total number of photo more than 10 or photo size exceeds 65536 kb
+
 3.1: refuse to save photo
+
 6: comment too long
+
 6.1: do flow 6 again
 
 --------------------------------------------------------------------------------------------------------------------
-**UC-P-10** (US 04.01.01, US 04.02.01-02)  
+### **UC-P-10** (US 04.01.01, US 04.02.01, US 04.03.01)  
 Use case name: search record
 Actors:
 * patient
@@ -393,14 +427,14 @@ Postconditions:
 
 Basic flow:
 1. user press on search box
-2. enter keywords
+2. enter keywords (can include geo-location/body-location keywords)
 3. press “enter” key on virtual keyboard
 4. searching results show up (nothing shows up if no matching records)
 
 Exception:
 
 --------------------------------------------------------------------------------------------------------------------
-**UC-P-11** (US 02.04.01, US 09.02.01, US 09.03.01, US 10.01.01, US 10.02.01, US 11.04.01)  
+### **UC-P-11** (US 02.04.01, US 09.02.01, US 09.03.01, US 10.01.01, US 10.02.01, US 11.04.01)  
 Use case name: view one record
 
 Actors:
@@ -433,11 +467,12 @@ Basic flow:
    4. read care provider’ comment(s)
 Exception:
 1b: picture too big in size or more than 10 pictures in total
+
 1b.1: refuse to add picture
 
 --------------------------------------------------------------------------------------------------------------------
-**UC-C-01**  
-Use case name: view patient(6.01.01)
+### **UC-C-01**  (6.01.01)
+Use case name: view patient
 
 Actors:
 * Care providers
@@ -460,11 +495,11 @@ Basic flow:
 2. The system will show the searching bar at the top of the screen and provide the list of patient names with the edit button and a add patient button on the button to the user
 
 Exception:
-1.if there is no patient assign to this care provider display “none”
+1. if there is no patient assign to this care provider display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-C-02**  
-Use case name: add patient 7.01.01
+### **UC-C-02**  7.01.01
+Use case name: add patient 
 
 Actors:
 * care provider
@@ -483,18 +518,19 @@ Postconditions:
 * The care provider will have the the patient USER ID showing  on view patient (UC-C-01)
 
 Basic flow:
+
 1.The care provider click on the add button in view patient (UC-C-01)
 2. The system generate a new activity that allow the care provider to input Patient User ID
 3. The care provider input these informations
 4.The system generate a new tag for the new patient in the view patient screen (UC-C-01)
 Exception:
-1.The minimum user id should be at least 8 characters
+1. The minimum user id should be at least 8 characters
+
 2. The description should be no more than 300 words otherwise the information will not be solved
 
 ---------------------------------------------------------------------------------------------------------------------
-**US-C-03**    
-Use case name: browse patient problems  (US 07.01.02 )
-
+### **US-C-03**     (US 07.01.02 )
+Use case name: browse patient problems 
 Actors: 
 * care provider
 
@@ -527,8 +563,8 @@ Exception:
 1.There could be no such patient so display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
-**US-C-04**  
-Use case name: add comment records to patient problems  (US 07.01.03 )
+### **US-C-04**  (US 07.01.03 )
+Use case name: add comment records to patient problems  
 
 Actors: 
 * care provider
@@ -558,7 +594,7 @@ Exception:
 1.There could be no such patient so display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
-**UC-C-05** (US 04.01.01,US 04.02.01,US 04.03.01)  
+### **UC-C-05** (US 04.01.01,US 04.02.01,US 04.03.01)  
 Use case name: search problem
 
 Actors:
@@ -581,8 +617,11 @@ Basic flow:
 2.The system  pops up the problem or the records which matches the keywords
 
 Exception:
-1.if the keywords doesn’t exist then display “none”
+1. if the keywords doesn’t exist then display “none”
 
 ---------------------------------------------------------------------------------------------------------------------
-"Wow" Factor
+### "Wow" Factor
 A nice UI for the paper-cut-out-doll view in selecting body parts for the records, with numbered body map for precise body location for records.
+
+### Note:
+US 08.01.01 is not explicitly written in any use cases above, but it’s implicity implemented by not adding a precondition of internet access for patient’s use cases.
