@@ -140,7 +140,7 @@ Care provider can add a new patient to his list of assigned patient
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Done by Project 5(Tuesday, 20 November 2018)
 
-## Add record 
+## Patient add record 
 Add a detailed record to a problem
 
 > Related user story:
