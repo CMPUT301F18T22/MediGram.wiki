@@ -5,11 +5,6 @@
 ## Team 22
 
 
-Use case ID naming conventions: 
-
-UC -- Use Case, S -- Sign up, P -- Patient, C -- Care provider, PC -- P and C, SA -- System Admin
-
-
 ---------------------------------------------------------------------------------------------------------------------
 ### **UC-01**  
 |Use case name | Sign in  |
@@ -20,9 +15,9 @@ UC -- Use Case, S -- Sign up, P -- Patient, C -- Care provider, PC -- P and C, S
 |Triggers | user starts the APP  
 |Preconditions | all user has the APP installed
 |       | care provider has internet access (not necessary for patient) |
-|Postconditions  | take patient t o UC-P-01
-|   | take care provider to UC-C-01 |
-|    |take unregistered user to UC-S-01 |
+|Postconditions  | take patient to patient page
+|   | take care provider to care provider page |
+|    |take unregistered user to sign up page |
 |Basic flow |1. starts APP
 |       | 2. enter user ID |
 |       | 2.1. if user has no id, they can choose to sign up |
@@ -32,15 +27,15 @@ UC -- Use Case, S -- Sign up, P -- Patient, C -- Care provider, PC -- P and C, S
 |       |3.1: take user to sign up page|
 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-S-01** (US 03.01.01, US 03.01.02, US 03.01.03)  
+### **UC-02** (US 03.01.01, US 03.01.02, US 03.01.03)  
 |Use case name| sign up new account |
 | ------| :----|
 |Actors  | new user |
 |Goal |  user creates a new account   |
-|Triggers| “create an account” button in UC-01  |
+|Triggers| “create an account” button in start page  |
 |Preconditions| new user does not already have a user ID|
 |Postconditions | new user ID created and saved by the APP |
-|       | take user to UC-01 |
+|       | take user to start page |
 |Basic flow|  1. enter new user ID |
 |       | 2. enter email |
 |       | 3. enter phone number |
@@ -51,74 +46,73 @@ UC -- Use Case, S -- Sign up, P -- Patient, C -- Care provider, PC -- P and C, S
 |       | 1.2: go back to Basic flow 1 |
 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-P-01**(US 03.02.01)    
+### **UC-03**(US 03.02.01)    
 |Use case name| view profile |
 | ---- | :--- |
 |Actors | patient |
 |Goal|  review patient profile, patient can select a specific body area to see its problems  |
-|Triggers | “Sign in” button in UC-01 |
+|Triggers | “Sign in” button in start page |
 |Preconditions | patient is signed in |
-| Postconditions | if patient sign out, take patient to UC-01 |
-|       | if patient search a problem, take patient to UC-P-02 |
+| Postconditions | if patient sign out, take patient to start page|
+|       | if patient search a problem, take patient to view problem page |
 |       | if patient edit profile, a keyboard pops up and user can type in new information |
 |Basic flow | 1. patient reads the page
-|       |   1. review profile
-|       |   2. reads body map
-|      |3. patient clicks one of the buttons/text input box
-|       | 3.1. click “sign out” button to log out and go back to sign in page
-|       | 3.2. click “edit” button to edit user profile
-|       | 3.3. enter a body area keyword and click “search” button to search specific problems |
-|Exception| 2: user input invalid (no such keyword) |
-|       | 2.1: enter again |
+|       |   2. review profile
+|       |   3. reads body map
+|      | 4. patient clicks one of the buttons/text input box
+|       | 4.1. click “sign out” button to log out and go back to sign in page
+|       | 4.2. click “edit” button to edit user profile
+|       | 4.3. enter a body area keyword and click “search” button to search specific problems |
+|Exception| 4.3: user input invalid (no such keyword) |
+|       | 4.3.1: enter again |
 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-P-02** (US 01.02.01, US 02.09.01)  
+### **UC-04** (US 01.02.01, US 02.09.01)  
 |Use case name| view problem list |
 | ------ | :----- |
 |Actors | patient |
 |Goal | show list of problems with titles, dates, and number of records |
-|Triggers | “Search” button in UC-P-01 |
+|Triggers | “Search” button in patient home page |
 |Preconditions | patient entered valid body area keyword |
-|Postconditions | new problem is added: UC-P-03
-|       | existing problem is edited: UC-P-04
-|       | search an existing problem: UC-P-05
-|       | show records of a problem UC-P-06
-|       | a problem is deleted: UC-P-07
+|Postconditions | new problem is added
+|       | existing problem is edited
+|       | search an existing problem
+|       | show records of a problem
+|       | a problem is deleted
 |       | a daily reminder is added
 |Basic flow| 1. read the history of problems
-|       |2. make a decision
+|       | 2. make a decision
 |       | 2.1. add a new problem by clicking plus button
 |       | 2.2. edit a problem by holding press on the problem icon, and choose “edit problem” option in the pop up menu
 |       | 2.3. search problem(s) by typing keywords in the search box (nothing shows up if no matching results)
 |       | 2.4. view records of a problem by clicking on the problem icon
 |       | 2.5. delete a problem by holding press on the problem icon, and choose “delete problem” option in the pop up menu
 |       | 2.6. add a daily reminder by holding press on the problem icon, and choose “add daily reminder” option in the pop up menu
-|Exception
-
+Exception | 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-P-03** (US 01.01.01, US 01.01.02, US 01.01.03, US 09.03.01, US 11.03.01)  
+### **UC-05** (US 01.01.01, US 01.01.02, US 01.01.03, US 09.03.01, US 11.03.01)  
 |Use case name| add problem
 |--- |:----|
 |Actors| patient
 |Goal| add a new problem with title, date & time, and description
-|Triggers| plus button in UC-P-02
+|Triggers| plus button in patient’s problem viewing page
 |Preconditions|
 |Postconditions | a new problem is added to list of problems
-|Basic flow |1. enter a problem title
-|       |2. set date & time with pop-up calendar and clock
-|       |3. write description of the problem
-|       |4. confirm changes
-|       |5. new problem added to list of problems
-|       |6. add at least two pictures 
-|Exception|1: problem title too long (limit 30 chars)
-|       |1.1: go back to flow 1, choose another title
-|       |3: description too long (limit 300 chars)
-|       |3.1: go back to flow 3, write description again
-|       |6: less than 2 pictures or picture size too big
-|       |6.1: ask user to re-add
+|Basic flow | 1. enter a problem title
+|       | 2. set date & time with pop-up calendar and clock
+|       | 3. write description of the problem
+|       | 4. confirm changes
+|       | 5. new problem added to list of problems
+|       | 6. add at least two pictures 
+|Exception| 1: problem title too long (limit 30 chars)
+|       | 1.1: go back to flow 1, choose another title
+|       | 3: description too long (limit 300 chars)
+|       | 3.1: go back to flow 3, write description again
+|       | 6: less than 2 pictures or picture size too big
+|       | 6.1: ask user to re-add
 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-P-04** (US 01.01.02, US 01.01.03, US 01.03.01, US 09.03.01, US 11.03.01)  
+### **UC-06** (US 01.01.02, US 01.01.03, US 01.03.01, US 09.03.01, US 11.03.01)  
 Use case name| edit problem
 -----|:----
 Actors | patient
@@ -138,9 +132,8 @@ Exception | 1: problem title too long
 |     | 3.1: go back to flow 3, write description again
 |     | 4: less than 2 pictures or picture size too big
 |     | 4.1: ask user to re-add
-
 --------------------------------------------------------------------------------------------------------------------
-### **UC-P-05** (US 04.01.01, US 04.02.01, US 04.03.01)  
+### **UC-07** (US 04.01.01, US 04.02.01, US 04.03.01)  
 Use case name | search problem
 |----|:----|
 Actors | patient
@@ -154,7 +147,7 @@ Basic flow | 1. user taps on search box
 |     | 4. search results show up (nothing shows up if no matching problems)
 Exception|
 --------------------------------------------------------------------------------------------------------------------
-### **UC-P-06** (US 02.01.01, US 10.03.01, US 11.01.01)  
+### **UC-08** (US 02.01.01, US 10.03.01, US 11.01.01)  
 Use case name | view record list
 |-----|:----|
 Actors | patient
@@ -174,26 +167,25 @@ Basic flow | 1. user reads the list of records
 |     | 2.4. user can see geo-locations for all records by clicking map button
 |     | 2.5. user can see details of one record by clicking on the record icon (UC-P-11)
 Exception |
-
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-P-07** (US 01.04.01)  
+### **UC-09** (US 01.04.01)  
 Use case name | delete problem
 |----|:---|
 Actors | patient
 Goal | delete a problem from the list of problems
-Triggers | “delete problem” option in the pop up menu after holding press on a problem in UC-P-02
+Triggers | “delete problem” option in the pop up menu after holding press on a problem in problem viewing page
 Preconditions | at least one problem is in the list
 Postconditions | the problem selected is deleted from the list
 Basic flow | 1. hold press a problem on the list
 |     | 2. click “delete problem” option in the pop up menu
 Exception |
 --------------------------------------------------------------------------------------------------------------------
-### **UC-P-08** (US 01.01.02, US 01.01.03, US 01.05.01, US 02.02-06.01, US 02.08.01, US 09.01.02, US 09.03.01, US 10.01.01, US 11.02.01)  
+### **UC-10** (US 01.01.02, US 01.01.03, US 01.05.01, US 02.02-06.01, US 02.08.01, US 09.01.02, US 09.03.01, US 10.01.01, US 11.02.01)  
 Use case name | add record 
-----|:---
+----|:----
 Actors | patient
 Goal | add a detailed record to a problem
-Triggers | add record button in UC-P-06
+Triggers | add record button in record viewing page
 Preconditions | current record is in the scope of a problem
 Postconditions | a new record with title, body location, picture, geo-location, date & time, and description is added to record list
 Basic flow | 1. click add record button
@@ -208,19 +200,19 @@ Basic flow | 1. click add record button
 |     | 10.  new record added
 Exception | 2: title too long
 |     | 2.1: re-enter tile
-|     | 3: user input body location not found
-|     | 3.1: re-enter a body location
-|     | 5: total number of photo more than 10 or photo size exceeds 65536 kb
-|     | 5.1: refuse to save photo
-|     | 7: description too long
-|     | 7.1: do 7 again
+|     | 4: total number of photo more than 10 or photo size exceeds 65536 kb
+|     | 4.1: refuse to save photo
+|     | 5: user input body location not found
+|     | 5.1: re-enter a body location
+|     | 8: description too long
+|     | 8.1: do flow 8 again
 --------------------------------------------------------------------------------------------------------------------
-### **UC-P-09** (US 10.01.01, US 01.01.02, US 01.01.03, US 09.01.02, US 09.03.01)  
+### **UC-11** (US 10.01.01, US 01.01.02, US 01.01.03, US 09.01.02, US 09.03.01)  
 Use case name | edit record
 ---|:---
 Actors | patient
 Goal | make change(s) to an existing record
-Triggers | “edit” button on the record icon in UC-P-06
+Triggers | “edit” button on the record icon in record viewing page
 Preconditions | there is at least one record in record list
 Postconditions | edited record with new information is updated
 Basic flow | 1. click on edit record button
@@ -237,9 +229,8 @@ Exception | 2: title too long
 |     | 3.1: refuse to save photo
 |     | 6: comment too long
 |     | 6.1: do flow 6 again
-
 --------------------------------------------------------------------------------------------------------------------
-### **UC-P-10** (US 04.01.01, US 04.02.01, US 04.03.01)  
+### **UC-12** (US 04.01.01, US 04.02.01, US 04.03.01)  
 Use case name | search record
 ----|:----
 Actors | patient
@@ -253,12 +244,12 @@ Basic flow | 1. user press on search box
 |     | 4. searching results show up (nothing shows up if no matching records)
 Exception |
 --------------------------------------------------------------------------------------------------------------------
-### **UC-P-11** (US 02.04.01, US 09.02.01, US 09.03.01, US 10.01.01, US 10.02.01, US 11.04.01)  
+### **UC-13** (US 02.04.01, US 09.02.01, US 09.03.01, US 10.01.01, US 10.02.01, US 11.04.01)  
 Use case name | view one record
 ----|:----
 Actors | patient
 Goal | see details of one record
-Triggers | clicking on a record in UC-P-06
+Triggers | clicking on a record in record viewing page
 Preconditions | there is at least one record in the list of records
 Postconditions | add photo and select corresponding body location
 |     | gallery of patient’s body location pictures
@@ -273,23 +264,20 @@ Basic flow | 1. add comment by clicking add comment button
 |     | 7. read care provider’ comment(s)
 Exception | 2: picture too big in size or more than 10 pictures in total
 |     | 2.1: refuse to add picture
-
 --------------------------------------------------------------------------------------------------------------------
-### **UC-C-01**  (US 06.01.01)
+### **UC-14**  (US 06.01.01)
 Use case name | view patient
 ----|:----
 Actors | Care providers
-Goal | The care provider can view the list of patients that he assigned to, also he is able to find the add button and searching bar on the screen
-Triggers | Care provider log into the app
+Goal | The care provider can view the list of patients that he is assigned to
+Triggers | Care provider is logged in
 Preconditions | the care provider need to connect to the internet, know his own id and the list of patient assign to him
-Postconditions | If the add button is clicked, take the care provider to UC-C-03
+Postconditions | If the add button is clicked, take the care provider to add patient page
 |    | If some key words are typed in the searching bar, take the care provider to UC-C-02
 Basic flow | 1. The care provider logged in 
 |    | 2. The system will show the searching bar at the top of the screen and provide the list of patient names with the edit button and a add patient button on the button to the user
-Exception | 1. if there is no patient assign to this care provider display “none”
-
----------------------------------------------------------------------------------------------------------------------
-### **UC-C-02**  (US 07.01.01)
+Exception | ---------------------------------------------------------------------------------------------------------------------
+### **UC-15**  (US 07.01.01)
 Use case name | add patient 
 ----|:----
 Actors | Care provider
@@ -305,7 +293,7 @@ Basic flow | 1. The care provider click on the add button in view patient (UC-C-
 Exception | 1. The minimum user id should be at least 8 characters
 |    | 2. The description should be no more than 300 words otherwise the information will not be solved
 ---------------------------------------------------------------------------------------------------------------------
-### **US-C-03**     (US 07.01.02 )
+### **UC-16**     (US 07.01.02 )
 Use case name | browse patient problems 
 ----|:----
 Actors | Care provider
@@ -325,7 +313,7 @@ Basic flow | 1. The care provider type the target patient’s user id in the sea
 |    | 10. The system display information includes gps location, picture of the past 
 Exception |
 ---------------------------------------------------------------------------------------------------------------------
-### **US-C-04**  (US 07.01.03 )
+### **UC-17**  (US 07.01.03 )
 Use case name | add comment records to patient problems  
 ----|:----
 Actors | Care provider
@@ -340,7 +328,7 @@ Basic flow | 1. The care provider noticed that there a new record to be commente
 |    | 5. The system update the comment to the list of the problem
 Exception | 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-C-05** (US 04.01.01,US 04.02.01,US 04.03.01)  
+### **UC-18** (US 04.01.01,US 04.02.01,US 04.03.01)  
 Use case name | search problem
 ----|:----
 Actors | Care provider 
@@ -357,3 +345,5 @@ A nice UI for the paper-cut-out-doll view in selecting body parts for the record
 
 ### Note:
 US 08.01.01 is not explicitly written in any use cases above, but it’s implicity implemented by not adding a precondition of internet access for patient’s use cases.
+
+
