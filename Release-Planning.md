@@ -194,7 +194,7 @@ search a record from list of record
 <br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 <br>
 
-## Care provider browse patient problems and records (December 3rd)
+## Care provider search patient problems and records (December 3rd)
 The care provider will find the target patient by typing the user id in the searching bar and browse the patient problems and records
 
 > Related user story:
