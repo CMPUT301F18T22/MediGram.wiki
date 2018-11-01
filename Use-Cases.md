@@ -276,7 +276,8 @@ Postconditions | If the add button is clicked, take the care provider to add pat
 |    | If some keywords are typed in the searching bar, take the care provider to UC-C-02
 Basic flow | 1. The care provider logged in 
 |    | 2. The system will show the searching bar at the top of the screen and provide the list of patient names with the edit button and a add patient button on the button to the user
-Exception | ---------------------------------------------------------------------------------------------------------------------
+Exception | 
+---------------------------------------------------------------------------------------------------------------------
 ### **UC-15**  (US 07.01.01)
 Use case name | Add patient 
 ----|:----
