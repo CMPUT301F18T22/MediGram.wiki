@@ -273,7 +273,7 @@ Goal | The care provider can view the list of patients that he is assigned to
 Triggers | Care provider is logged in
 Preconditions | Internet access
 Postconditions | If the add button is clicked, take the care provider to add patient page
-|    | If some keywords are typed in the searching bar, take the care provider to UC-C-02
+|    | If some keywords are typed in the searching bar, the care provider can view the patient
 Basic flow | 1. The care provider logged in 
 |    | 2. The system will show the searching bar at the top of the screen and provide the list of patient names with the edit button and a add patient button on the button to the user
 Exception | 
@@ -283,14 +283,14 @@ Use case name | Add patient
 ----|:----
 Actors | Care provider
 Goal | Care provider can add a new patient to his list of assigned patient
-Triggers | Care provider click the add button on the right side of the screen(UC-C-01)
+Triggers | Care provider click the add button on the right side of the screen
 Preconditions | The system will pop up a new activity that allow the care provider to add a patient
 Postconditions | After the system received the input from the user, it append the new information into care provider’s list.
-|    | The care provider will have the the patient USER ID showing  on view patient (UC-C-01)
-Basic flow | 1. The care provider click on the add button in view patient (UC-C-01)
+|    | The care provider will have the the patient USER ID showing  on view patient
+Basic flow | 1. The care provider click on the add button in view patient 
 |    | 2. The system generate a new activity that allow the care provider to input Patient User ID
 |    | 3. The care provider input these informations
-|    | 4. The system generate a new tag for the new patient in the view patient screen (UC-C-01)
+|    | 4. The system generate a new tag for the new patient in the view patient screen
 Exception | 1. The minimum user id should be at least 8 characters
 |    | 2. The description should be no more than 300 words otherwise the information will not be solved
 ---------------------------------------------------------------------------------------------------------------------
