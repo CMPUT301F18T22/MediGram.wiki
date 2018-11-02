@@ -78,11 +78,13 @@
 | ------ | :----- |
 |Actors | Patient |
 |Goal | Show list of problems with titles, dates, and number of records |
-|Triggers | User chose to see problem list|
-|Preconditions | Patient entered valid body area keyword |
+|Triggers | Patient chooses to view their problem list|
+|Preconditions |    |
 |Postconditions |    |
-|Basic flow| 1. Read the history of problems
-Exception | 
+|Basic flow| 1. Patient choose the view problem list on the user profile page
+|       | 2. List of all the problems they have added so far is displayed|
+|Exception | 2: Patient has no problems to view|
+|       | 2.1: The patient can add the first problem|
 ---------------------------------------------------------------------------------------------------------------------
 ### **UC-06** (US 01.01.01, US 01.01.02, US 01.01.03, US 11.03.01)  
 |Use case name| Add problem
@@ -413,7 +415,7 @@ Basic flow | 1. User chooses to view body location on a picture
 Exception |
 --------------------------------------------------------------------------------------------------------------------
 ### **UC-27**  (US 06.01.01)
-Use case name | View patient
+Use case name | View List of Patients
 ----|:----
 Actors | Care provider
 Goal | The care provider can view the list of patients that he is assigned to
@@ -440,23 +442,22 @@ Basic flow | 1. The care provider clicks on the add button in view patient
 Exception | 1. The minimum user id should be at least 8 characters
 |    | 1.1: Go to flow 2
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-29**  (US 03.03.01, US 07.01.02 )
+### **UC-29**  (US 03.03.01, US 07.01.02)
 Use case name | Browse patient problems 
 ----|:----
 Actors | Care provider
 Goal | Browse the problems of a patient
-Triggers | The care provider starts to type in the searching bar
-Preconditions | There is at least one patient in the list
-Postconditions | Display the target patient
-Basic flow | 1. Enter the target patient’s user id in the searching bar
-|    | 2. The system finds the target patient and display him on the top of the list (nothing shows up if no matching results)
-|    | 3. Click on the target patient 
-|    | 4. Patient’s profile (contact info) shown
-|    | 5. Choose to view problems
-|    | 6. A list of the problems that the patient has shown
-Exception |
+Triggers | The care provider selects a target patient
+Preconditions | There is at least one patient assigned to the care provider
+Postconditions | Display the target patient's problems if there are any
+Basic flow | 1. Care provider selects a patient from their list of assigned patients 
+|    | 2. Patient’s profile (contact info) shown
+|    | 3. Choose to view problems
+|    | 4. A list of the problems that the patient has shown
+|Exception | 4. The patient does not have any problems to display
+|    | 4.1 The care provider can go back to the patient's contact info page. 
 ---------------------------------------------------------------------------------------------------------------------
-### **UC-30**  (US 02.07.01, US 07.01.03 )
+### **UC-30**  (US 02.07.01, US 07.01.03)
 Use case name | Add comment records to patient problems  
 ----|:----
 Actors | Care provider
