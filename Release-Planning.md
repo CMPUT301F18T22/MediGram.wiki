@@ -121,10 +121,13 @@ See details of one record
 The care provider can view the list of patients that he assigned to, also he is able to find the add button and searching bar on the screen
 
 > Related user story:
-<br>US 06.01.01
-<br>As a care provider, I want to view a list of patients I am assigned to.
 <br>US 02.07.01
 <br>As care provider, I want to add new comment records to a problem for my patients.
+<br>US 06.01.01
+<br>As a care provider, I want to view a list of patients I am assigned to.
+<br>US 07.01.02
+<br>As a care provider, I want to want to browse my patients problems.
+
 <br>
 
 ## Add patient(November 20th)
@@ -192,14 +195,20 @@ search a record from list of record
 <br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 <br>US 04.03.01
 <br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+<br>US 10.03.01
+<br>As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 <br>
 
 ## Care provider search patient problems and records (December 3rd)
 The care provider will find the target patient by typing the user id in the searching bar and browse the patient problems and records
 
 > Related user story:
-<br>US 07.01.02
-<br>As a care provider, I want to want to browse my patients problems.
+<br>US 04.01.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
+<br>US 04.02.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+<br>US 04.03.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 <br>US 10.03.01
 <br>As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 <br>
