@@ -25,7 +25,7 @@ https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_
 MIT License
 
 
-Copyright (c) 201 MediGram
+Copyright (c) 2018 MediGram
 
 
 
