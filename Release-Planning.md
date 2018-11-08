@@ -1,8 +1,8 @@
 # ****Done by Project 3(Friday, 2 November 2018)****
 
-* Finish Object Oriented Analysis and Design
-* Create UML diagram
-* Create Unittest cases
+- [x] Finish Object Oriented Analysis and Design 
+- [x] Create UML diagram 
+- [x] Create Unit test cases
 
 
 # Done by Project 4(Tuesday, 20 November 2018)
