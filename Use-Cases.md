@@ -359,7 +359,7 @@ Preconditions | The camera is working
 |     | Album is not empty
 Postconditions | Photo is edited
 Basic flow | 1. Choose to edit photo
-|     | 2. Take a photo or choose a photo from album
+|     | 2. Take a photo or choose a photo from the album
 |     | 3. Replace old photo with the new one
 |     | 3. Confirm photo editing
 Exception | 2: Maximum number of photos exceeds 10
@@ -422,7 +422,6 @@ Goal | The care provider can view the list of patients that he is assigned to
 Triggers | Care provider is logged in
 Preconditions | Internet access
 Postconditions | If the add button is clicked, take the care provider to add patient page
-|    | If some keywords are typed in the searching bar, take the care provider to UC-C-02
 Basic flow | 1. The care provider logs in 
 |    | 2. The care provider sees the list of patients
 Exception | No internet access
