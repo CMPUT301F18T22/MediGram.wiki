@@ -1,3 +1,16 @@
+## Libraries
+### Robotium
+Developer: RobotiumTech  
+https://github.com/RobotiumTech/robotium 
+
+### Jest-Droid  
+Developer: Searchly  
+https://github.com/searchbox-io/Jest/tree/master/jest-droid  
+
+### Gson
+Developer: Google  
+https://github.com/google/gson  
+   
 ## References 
 |Used in |Author  |Link   | Date First Used  |
 |---|---|---|---|
@@ -5,8 +18,6 @@
 |AccountManager | LuFFy (Ravi Patel)   | https://stackoverflow.com/questions/6119722/how-to-check-edittexts-text-is-email-address-or-not | Nov. 10, 2018 |
 |   | MRX  | https://stackoverflow.com/questions/44773940/check-internet-connection-android  | Nov. 10, 2018   |
 |LoginActivityTest|Ian Watts|https://github.com/ta301-ks/lonelyTwitter/blob/lab7UI/app/src/androidTest/java/ca/ualberta/cs/lonelytwitter/LonelyTwitterActivityTest.java|Nov. 14, 2018|
-|   |Stan Kurdziel|https://stackoverflow.com/questions/28960898/getting-context-in-androidtestcase-or-instrumentationtestcase-in-android-studio|Nov. 10, 2018|
+|   |Stan Kurdziel|https://stackoverflow.com/questions/28960898/getting-context-in-androidtestcase-or-instrumentationtestcase-in-android-studio|Nov. 10, 2018|  
 
-
-   
 
