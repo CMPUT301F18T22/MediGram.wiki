@@ -84,13 +84,13 @@ Add a detailed record to a problem
 
 > Related user story:
 <br>US 01.05.01
-<br>As a patient I want to add records (photos, locations, comments) to problems.
+<br>As a patient I want to add records (locations, comments) to problems.
 <br>US 02.02.01
 <br>As a patient, I want to add records to problems.
+<br>US 02.03.01
+<br>As a patient, records can have a geo-location.
 <br>US 02.05.01
 <br>As a patient, records can have a title and comment.
-<br>US 02.06.01
-<br>As a patient, records can have a photo.
 <br>US 02.08.01
 <br>As a patient, records have a timestamp.
 <br>US 09.03.01
@@ -145,10 +145,12 @@ Care provider can add a new patient to his list of assigned patient
 Add a detailed record to a problem
 
 > Related user story:
-<br>US 02.03.01
-<br>As a patient, records can have a geo-location.
+<br>US 01.05.01
+<br>As a patient I want to add records (photos) to problems.
 <br>US 02.04.01
 <br>As a patient, records can have a body location.
+<br>US 02.06.01
+<br>As a patient, records can have a photo.
 <br>US 02.09.01
 <br>As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
 <br>US 09.01.02
