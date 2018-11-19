@@ -93,8 +93,6 @@ Add a detailed record to a problem
 <br>As a patient, records can have a title and comment.
 <br>US 02.08.01
 <br>As a patient, records have a timestamp.
-<br>US 09.03.01
-<br>As a sys admin, I want each photograph to be under 65536 bytes in size.
 <br>
 
 ## View record list(November 17th)
@@ -113,8 +111,21 @@ See details of one record
 > Related user story:
 <br>US 02.01.01
 <br>As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
+<br>
 
 
+
+## Search problem(November 17th)
+Search problems and records according to specific key word
+
+> Related user story:
+<br>US 04.01.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
+<br>US 04.02.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+<br>US 04.03.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+<br>
 
 ## Care provider(November 20th)
 ##  View patient(November 20th)
@@ -138,6 +149,21 @@ Care provider can add a new patient to his list of assigned patient
 <br>As a care provider, I want to add patients that I am assigned to.
 <br>
 
+
+## Search problems(December 3rd)
+The care provider will find the target problems of the corresponding patient by typing the keyword in the searching bar and browse the patient problems and records
+
+> Related user story:
+<br>US 04.01.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
+<br>US 04.02.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+<br>US 04.03.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+<br>US 10.03.01
+<br>As a patient or care provider, I want to see a map of all records for a patient (that have locations).
+<br>
+
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Done by Project 5(Monday, December 3rd 2018)
 
@@ -155,6 +181,8 @@ Add a detailed record to a problem
 <br>As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
 <br>US 09.01.02
 <br>As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
+<br>US 09.03.01
+<br>As a sys admin, I want each photograph to be under 65536 bytes in size.
 <br>US 10.01.01
 <br>As a patient, I want to specify a geo location on a map of a record.
 <br>US 11.02.01
@@ -165,7 +193,7 @@ Add a detailed record to a problem
 Make change(s) to an existing record
 
 > Related user story:
-<br>US 09.01.02 (added 2018-04-06)
+<br>US 09.01.02 
 <br>As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
 <br>US 08.01.01
 <br>As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
@@ -173,18 +201,6 @@ Make change(s) to an existing record
 <br>As a sys admin, I want each photograph to be under 65536 bytes in size.
 <br>US 10.01.01
 <br>As a patient, I want to specify a geo location on a map of a record.
-<br>
-
-## Patient search problem(November 30th)
-search problems and records according to  specific key word
-
-> Related user story:
-<br>US 04.01.01
-<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
-<br>US 04.02.01
-<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
-<br>US 04.03.01
-<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 <br>
 
 ## Patient search record(December 1st)
@@ -201,7 +217,7 @@ search a record from list of record
 <br>As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 <br>
 
-## Care provider search patient problems and records (December 3rd)
+## Care provider search patient(December 3rd)
 The care provider will find the target patient by typing the user id in the searching bar and browse the patient problems and records
 
 > Related user story:
