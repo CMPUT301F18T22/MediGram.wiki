@@ -106,16 +106,6 @@ View list of records of a problem
 
 
 
-## View one record(November 17th)
-See details of one record
-
-> Related user story:
-<br>US 02.01.01
-<br>As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
-<br>
-
-
-
 ## Search problem(November 17th)
 Search problems and records according to specific key word
 
@@ -190,7 +180,17 @@ Add a detailed record to a problem
 <br>As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo.
 <br>
 
-## Patient edit record(November 28th)
+
+## View one record(November 28th)
+See details of one record
+
+> Related user story:
+<br>US 02.01.01
+<br>As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
+<br>
+
+
+## Patient edit record(November 30th)
 Make change(s) to an existing record
 
 > Related user story:
