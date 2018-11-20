@@ -6,7 +6,7 @@
 
 
 # Done by Project 4(Tuesday, 20 November 2018)
- Project 4 not finished yet
+ - [x] Project 4 finished
 
 ## Sign in     (November 7th)
 Log the user into APP and take them to their corresponding page
