@@ -1,4 +1,4 @@
-### UML diagram part 3
+### UML diagram part 4
 ![](https://github.com/CMPUT301F18T22/MediGram/blob/master/doc/MediGram%20UML.png)
 
 Using lucid chart to create the UML
