@@ -19,5 +19,6 @@ https://github.com/google/gson
 |   | MRX  | https://stackoverflow.com/questions/44773940/check-internet-connection-android  | Nov. 10, 2018   |
 |LoginActivityTest|Ian Watts|https://github.com/ta301-ks/lonelyTwitter/blob/lab7UI/app/src/androidTest/java/ca/ualberta/cs/lonelytwitter/LonelyTwitterActivityTest.java|Nov. 14, 2018|
 |   |Stan Kurdziel|https://stackoverflow.com/questions/28960898/getting-context-in-androidtestcase-or-instrumentationtestcase-in-android-studio|Nov. 10, 2018|  
+|ProblemListActivity|Jonathan Davis| https://www.youtube.com/watch?v=ZEEYYvVwJGY|Nov. 13, 2018|
 
 
