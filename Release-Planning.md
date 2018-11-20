@@ -45,8 +45,6 @@ Add a new problem with title, date & time, and description
 <br>As a patient, I want the maximum length of the task description to be at least 300 characters.
 <br>US 08.01.01
 <br>As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
-<br>US 09.03.01
-<br>As a sys admin, I want each photograph to be under 65536 bytes in size.
 <br>US 11.03.01
 <br>As a patient, I should be able to have at least 2 body location pictures.
 <br>
