@@ -20,5 +20,9 @@ https://github.com/google/gson
 |LoginActivityTest|Ian Watts|https://github.com/ta301-ks/lonelyTwitter/blob/lab7UI/app/src/androidTest/java/ca/ualberta/cs/lonelytwitter/LonelyTwitterActivityTest.java|Nov. 14, 2018|
 |   |Stan Kurdziel|https://stackoverflow.com/questions/28960898/getting-context-in-androidtestcase-or-instrumentationtestcase-in-android-studio|Nov. 10, 2018|  
 |ProblemListActivity|Jonathan Davis| https://www.youtube.com/watch?v=ZEEYYvVwJGY|Nov. 13, 2018|
+|MapsActivity|Android/Google|https://developer.android.com/training/location/retrieve-current|Nov. 24, 2018|
+|   |Sharanu/Hitesh Sahu|https://stackoverflow.com/questions/17143129/add-marker-on-android-google-map-via-touch-or-tap|Nov. 24, 2018|
+
+
 
 
