@@ -22,6 +22,7 @@ https://github.com/google/gson
 |ProblemListActivity|Jonathan Davis| https://www.youtube.com/watch?v=ZEEYYvVwJGY|Nov. 13, 2018|
 |MapsActivity|Android/Google|https://developer.android.com/training/location/retrieve-current|Nov. 24, 2018|
 |   |Sharanu/Hitesh Sahu|https://stackoverflow.com/questions/17143129/add-marker-on-android-google-map-via-touch-or-tap|Nov. 24, 2018|
+|GalleryActivity|Nic Raboy|https://www.thepolyglotdeveloper.com/2015/05/make-a-gallery-like-image-grid-using-native-android/|Dec. 1, 2018|
 
 
 
