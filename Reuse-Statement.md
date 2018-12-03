@@ -24,8 +24,8 @@ https://github.com/google/gson
 |   |Sharanu/Hitesh Sahu|https://stackoverflow.com/questions/17143129/add-marker-on-android-google-map-via-touch-or-tap|Nov. 24, 2018|
 |GalleryActivity|Nic Raboy|https://www.thepolyglotdeveloper.com/2015/05/make-a-gallery-like-image-grid-using-native-android/|Dec. 1, 2018|
 |RecordActivity|ProgrammingKnowledge|http://www.codebind.com/android-tutorials-and-examples/android-studio-android-alert-dialog-example/|Nov. 27, 2018|
-|RecordActivity|Coding Demos|https://www.youtube.com/watch?v=plnLs6aST1M&t=287s|Nov. 27, 2018|
-|RecordActivity|AtaerCaner|https://stackoverflow.com/questions/42703266/how-to-send-data-from-an-activity-to-a-custom-dialog-which-extends-dialog-fragme|Nov. 27, 2018|
+|   |Coding Demos|https://www.youtube.com/watch?v=plnLs6aST1M&t=287s|Nov. 27, 2018|
+|   |AtaerCaner|https://stackoverflow.com/questions/42703266/how-to-send-data-from-an-activity-to-a-custom-dialog-which-extends-dialog-fragme|Nov. 27, 2018|
 
 
 
