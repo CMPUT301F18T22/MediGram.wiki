@@ -160,6 +160,7 @@ The care provider will find the target problems of the corresponding patient by 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # Done by Project 5(Monday, December 3rd 2018)
+- [x] Project 5 finished
 
 ## Patient add record (November 25th)
 Add a detailed record to a problem
