@@ -11,6 +11,11 @@
 ## Sign in     (November 7th)
 Log the user into APP and take them to their corresponding page
 <br>
+> Related user story:
+<br> US 03.04.01
+<br>As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+<br>
+
  
 ## Sign up new account  (November 7th)
 User creates a new account
@@ -230,4 +235,29 @@ The care provider will find the target patient by typing the user id in the sear
 <br>As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 <br>
 
+## Care provider search patient(December 3rd)
+The care provider will find the target patient by typing the user id in the searching bar and browse the patient problems and records
 
+> Related user story:
+<br>US 04.01.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
+<br>US 04.02.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+<br>US 04.03.01
+<br>As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+<br>US 10.03.01
+<br>As a patient or care provider, I want to see a map of all records for a patient (that have locations).
+<br>
+
+## Log in     (December 3rd)
+Log the user into APP and take them to their corresponding page
+<br>
+> Related user story:
+<br> US 03.04.01
+<br>As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+<br>US 03.05.01
+<br>As a patient or care provider, when I use a new device I want to be able to use the same profile.
+<br>US 03.06.01
+<br>As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
+<br>US 03.07.01
+<br>As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
